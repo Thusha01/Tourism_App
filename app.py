@@ -127,8 +127,8 @@ except:
 # -------------------------------
 # DATA VIEW
 # -------------------------------
-st.subheader("📂 Dataset Preview")
-st.dataframe(df.tail(192))
+st.subheader("📂 Dataset Preview using for train the model")
+st.dataframe(df.tail(169))
 
 # -------------------------------
 # ABOUT SECTION
